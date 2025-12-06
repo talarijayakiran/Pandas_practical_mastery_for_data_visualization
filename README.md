@@ -19,7 +19,7 @@ This project extends my learning from Coursera:
 ##  How to Run
 1. Clone the repo:
    ```bash
-   git clone https://github.com/<your-username>/pandas-data-analysis-titanic.git
+   git clone https://github.com/talarijayakiran/Pandas_practical_mastery_for_data_visualization?tab=readme-ov-file
 
 ## Installation requirements
 pip install pandas numpy matplotlib seaborn
